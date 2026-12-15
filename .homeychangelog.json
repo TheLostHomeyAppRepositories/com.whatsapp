@@ -508,5 +508,8 @@
   },
   "3.0.35": {
     "en": "FIX: Baileys 7.1.1 and better pairing diagnostics"
+  },
+  "3.0.36": {
+    "en": "FIX: app crash at startup when the saved WhatsApp session is unreadable"
   }
 }
